@@ -7,4 +7,5 @@ System Requirements for BlueEar
 FAQ
 -----
 - Can I use BlueEar to capture EDR (Enhanced Data Rate) packets? The answer is two parts: Yes, BlueEar can capture only headers of EDR packets because headers of EDR packets are modulated with GFSK scheme. No, BlueEar cannot demodulate payloads of EDR packets. This is because the limitation imposed by Ubertooth hardware. That is, Ubertooth radio only supports GFSK modulation/demodulation scheme. It doesn't support DPSK or QDPSK, which is the modulation scheme used for EDR packets. However, as a proof of the concept, BlueEar works fine.
+- Note about running BlueEar. It is recommended to run BlueEar on a dedicated PC. This dedicated PC should not be a part of the Bluetooth link that is targeted by BlueEar.
  
